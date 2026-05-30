@@ -1,0 +1,58 @@
+{
+  "host": "localhost:3000",
+  "appVersionName": "1.0.0",
+  "appVersionCode": 1,
+  "shortName": "HireMind",
+  "name": "HireMind AI",
+  "description": "Land Your Dream Job with AI Precision — ATS resume optimization, mock interviews, and career coaching.",
+  "launcherName": "HireMind",
+  "packageName": "com.hiremind.ai",
+  "display": "standalone",
+  "orientation": "portrait",
+  "startUrl": "/",
+  "themeColor": "#3B82F6",
+  "backgroundColor": "#ffffff",
+  "appKey": {
+    "algorithm": "RS256",
+    "keyPath": "./signing-key.pem"
+  },
+  "fallbackType": "customtabs",
+  "enableNotifications": false,
+  "signing": {
+    "keystorePath": "./hiremind-keystore.jks",
+    "keystorePassword": "hiremind123",
+    "keyAlias": "hiremind",
+    "keyPassword": "hiremind123"
+  },
+  "appVersionSource": "local",
+  "iconDictionary": {
+    "adaptiveIconBackground": "./twa/adaptive-icon-background.png",
+    "adaptiveIconForeground": "./twa/adaptive-icon-foreground.png",
+    "icon": "./twa/app-icon-512.png",
+    "icon512": "./twa/app-icon-512.png"
+  },
+  "screenshots": [
+    {
+      "src": "./twa/screenshot-1-dashboard.png",
+      "sizes": "1080x2160",
+      "label": "Dashboard Overview"
+    },
+    {
+      "src": "./twa/screenshot-2-ats.png",
+      "sizes": "1080x2160",
+      "label": "ATS Resume Scanner"
+    },
+    {
+      "src": "./twa/screenshot-3-interviews.png",
+      "sizes": "1080x2160",
+      "label": "Mock Interviews"
+    },
+    {
+      "src": "./twa/screenshot-4-tracker.png",
+      "sizes": "1080x2160",
+      "label": "Job Tracker"
+    }
+  ],
+  "features": [],
+  "enabledSplashScreenFadeOut": true
+}
